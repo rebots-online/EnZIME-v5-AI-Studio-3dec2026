@@ -1,0 +1,6 @@
+{
+  "name": "EnZIME v5 — Offline Knowledge Workspace",
+  "description": "Offline ZIM archive reader, DynDon storage collection planner, meaning-anchored multimodal notes, and cited local AI synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

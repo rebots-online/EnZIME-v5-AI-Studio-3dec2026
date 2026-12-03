@@ -1,0 +1,1 @@
+Make this prototype using Android form factor. optimizing the screens for various mobile formats. The AnZimmermanLib can be found in the vendored-in section of https://github.com/rebots-online/EnZIME-v4/tree/master/VENDOR You can hotlink images from the html
